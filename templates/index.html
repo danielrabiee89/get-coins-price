@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block tite %}coins price{% endblock tite %}
+{% block content %}
+<form action=""method="POST">
+    <label for="coin">coin</label>
+    <input type="text" name="coin" required/> <br/> <br/>
+    <input type="submit"value="tell me the price"/>
+</form>
+ {% if price %}
+ <p>{{coin}}={{price}}USD</p>
+ <p></p>
+
+ {% endif %}
+ {% if erorr %}
+ <p>{{erorr}}</p>
+ 
+{% endif %}
+
+{% endblock content %}
